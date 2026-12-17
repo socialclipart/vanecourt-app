@@ -1,0 +1,17 @@
+/* Vanecourt brand tokens – taken from vanecourt.network (css/style.css) */
+@font-face{font-family:'Libre Caslon Text';font-style:normal;font-weight:400;font-display:swap;
+  src:url(./fonts/libre-caslon-text-latin.woff2) format('woff2'),url(./fonts/libre-caslon-text-latin-ext.woff2) format('woff2')}
+
+:root{
+  --green:#0f241b;       /* main dark background */
+  --paper:#f4f0e5;       /* light background */
+  --cream:#ebe5d4;       /* secondary light surface */
+  --ink:#18201b;         /* body text */
+  --muted:#59625b;       /* secondary text */
+  --brass:#a88a52;       /* accent (gold) */
+  --brass-soft:#c9ae78;  /* accent on dark backgrounds, logo colour */
+  --brass-ink:#7f6530;   /* small gold text on light backgrounds (readable) */
+  --rule:rgba(24,32,27,.22);
+  --rule-light:rgba(244,240,229,.22);
+  --f:'Libre Caslon Text',Georgia,'Times New Roman',serif;
+}

@@ -1,0 +1,12 @@
+{
+  "_note": "Fake sample data for the prototype. No real member data in this public repo.",
+  "members": [
+    {"id": 1, "name": "Anna Beispiel", "city": "Erlangen", "role": "Founder", "industry": "Software"},
+    {"id": 2, "name": "Max Muster", "city": "Nürnberg", "role": "Freelancer", "industry": "Design"},
+    {"id": 3, "name": "Lena Test", "city": "Fürth", "role": "Founder", "industry": "Food"}
+  ],
+  "events": [
+    {"id": 1, "title": "Business Dinner", "city": "Nürnberg", "date": "2027-01-21"},
+    {"id": 2, "title": "Founder Meetup", "city": "Erlangen", "date": "2027-02-04"}
+  ]
+}
