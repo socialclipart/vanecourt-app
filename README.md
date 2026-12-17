@@ -4,7 +4,8 @@ Prototype of the web app for [Vanecourt](https://vanecourt.network), an internat
 
 ## Status
 - Prototype stage: runs on **fake sample data** (`data/sample.json`), no database connected yet.
-- Deployed automatically by Vercel on every push to `main`.
+- Deployed automatically by Vercel on every push to `main`, into its **own** Vercel project `vanecourt-app`.
+- ⚠️ This repo must **never** be connected to the Vercel project `vanecourt` (the website). That happened once and a push took the website offline.
 - The website (vanecourt.network) is a separate project and is **not** changed by this repo.
 
 ## Brand
